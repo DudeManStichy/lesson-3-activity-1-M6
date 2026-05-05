@@ -1,0 +1,29 @@
+#social-media{
+    background-color: rgb(21, 28, 66);
+}
+
+.media_link{
+    border: 2px solid rgba(247, 134, 41, 0.729);
+    border-radius: 4px;
+    margin-right: 18px;
+    background: transparent;
+    text-align: left;
+}
+
+.media_link i{
+    font-size: 22px;
+
+}
+
+.media_link h4{
+    font-size: 16px;
+    font-weight: 500;
+}
+
+.fab, .fas {
+
+font-family: "Font Awesome 5 Free" !important; /* Adjust '5' to '6' if using FA6 */
+
+font-weight: 900;
+
+}
